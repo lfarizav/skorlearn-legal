@@ -10,7 +10,7 @@ permalink: /terms/
 
 ## 1. Who offers Skorlearn
 
-Skorlearn is offered by Luis Felipe Ariza Vesga, an individual in Bogotá, Colombia. Contact: beantagecoffeeroaster@gmail.com.
+Skorlearn is offered by Luis Ariza, an individual in Bogotá, Colombia. Contact: contacto@beanters.com.
 
 ## 2. What Skorlearn is
 

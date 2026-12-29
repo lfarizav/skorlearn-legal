@@ -10,7 +10,7 @@ permalink: /pt/privacy/
 
 ## Quem é o responsável
 
-O Skorlearn é publicado por Luis Felipe Ariza Vesga, pessoa física em Bogotá, Colômbia ("eu", "o desenvolvedor"). Contato: beantagecoffeeroaster@gmail.com.
+O Skorlearn é publicado por Luis Ariza, pessoa física em Bogotá, Colômbia ("eu", "o desenvolvedor"). Contato: contacto@beanters.com.
 
 ## Resumo
 
@@ -65,7 +65,7 @@ Onde quer que você more, pode me perguntar o que tenho sobre você, pedir que e
 - **União Europeia (GDPR):** você pode pedir acesso, retificação, apagamento, limitação e portabilidade, opor-se ao tratamento e reclamar à sua autoridade de proteção de dados.
 - **Estados Unidos:** em alguns estados, você pode optar por não receber anúncios personalizados pela linha de opções de privacidade em Configurações.
 
-Escreva para beantagecoffeeroaster@gmail.com.
+Escreva para contacto@beanters.com.
 
 ## Idade
 

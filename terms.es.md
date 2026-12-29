@@ -10,7 +10,7 @@ permalink: /es/terms/
 
 ## 1. Quién ofrece Skorlearn
 
-Skorlearn la ofrece Luis Felipe Ariza Vesga, persona natural en Bogotá, Colombia. Contacto: beantagecoffeeroaster@gmail.com.
+Skorlearn la ofrece Luis Ariza, persona natural en Bogotá, Colombia. Contacto: contacto@beanters.com.
 
 ## 2. Qué es Skorlearn
 
